@@ -1,0 +1,26 @@
+@theme {
+  --animate-appear-slide-down: appear-key 1s ease-in-out;
+
+  --animate-rotate-infinite: rotate-infinite-key 20s linear infinite;
+
+  @keyframes rotate-infinite-key {
+    0% {
+      transform: rotate(0deg);
+    }
+    100% {
+      transform: rotate(360deg);
+    }
+  }
+
+  @keyframes appear-key {
+    from {
+      opacity: 0;
+      transform: translateY(-50px);
+    }
+
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}

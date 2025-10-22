@@ -1,0 +1,4 @@
+:root {
+  @apply bg-paper
+  text-body-lighter;
+}

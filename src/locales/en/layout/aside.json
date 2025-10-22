@@ -1,0 +1,9 @@
+{
+  "title": "Aside",
+
+  "nav": {
+    "about": "About us",
+    "location": "Location",
+    "contact": "Contact us"
+  }
+}

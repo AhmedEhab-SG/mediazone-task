@@ -1,0 +1,8 @@
+{
+  "title": "Header",
+
+  "nav": {
+    "home": "Home",
+    "project": "Project"
+  }
+}

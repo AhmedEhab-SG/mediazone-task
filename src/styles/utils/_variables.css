@@ -1,0 +1,17 @@
+@theme {
+  /* dark mode */
+  --color-primary: #4f1007;
+  --color-secondary: #6e4637;
+  --color-tertiary: #1b0e1d;
+
+  --color-paper: #000000;
+
+  --color-body-light: #b4ccc7;
+  --color-body-lighter: #fffff0;
+
+  /* shadow */
+  --shadow-header: 0 10px 30px -10px rgba(2, 12, 27, 0.7);
+  --shadow-box-xl: 10px 10px 30px -10px rgba(2, 12, 27, 0.9);
+  --shadow-box-lg: 10px 10px 30px -10px rgba(2, 12, 27, 0.9);
+  --shadow-box-md: 10px 10px 30px -10px rgba(2, 12, 27, 0.8);
+}

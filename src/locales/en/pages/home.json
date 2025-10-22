@@ -1,0 +1,55 @@
+{
+  "title": "Home",
+  "sections": {
+    "hero": {
+      "title": "Find the Right Part.",
+      "subtitle": "Every Time"
+    },
+
+    "about": {
+      "title": "About Us",
+
+      "contentOne": "From engine components to brake pads, filters, and body panels",
+      "contentTwo": " — AutoParts Egypt connects you with a wide range of genuine and aftermarket car parts for all major brands:",
+      "contentThree": "Toyota, Hyundai, Kia, Nissan, BMW, Mercedes, and more.",
+
+      "buttonText": "Shop Now",
+
+      "cards": {
+        "cardOne": {
+          "title": "Car wheels"
+        },
+        "cardTwo": {
+          "title": "Suspensions"
+        },
+        "cardThree": {
+          "title": "Brake Pads"
+        },
+        "shop": "Stop"
+      }
+    },
+
+    "whyChooseUs": {
+      "title": "Why Choose Adel Shalaby ?",
+
+      "items": {
+        "one": {
+          "title": "100% Genuine & Certified Parts",
+          "description": ""
+        },
+        "two": {
+          "title": "Fast Nationwide Delivery",
+          "description": "Our team helps you find the right part for your vehicle."
+        },
+        "three": {
+          "title": "Competitive Prices",
+          "description": ""
+        },
+        "four": {
+          "title": "Expert Support",
+          "description": ""
+        }
+      }
+    }
+  }
+}
