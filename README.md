@@ -1,6 +1,6 @@
 # MediaZone - Task
 
-#### the application is not responsive and works with 1980×1080
+#### the application is not responsive and works on 1980×1080 screens
 
 ## Getting Started
 
